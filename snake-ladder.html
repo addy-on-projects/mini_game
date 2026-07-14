@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake &amp; Ladder — Mini Game Hub</title>
+  <meta name="description" content="Play Snake and Ladder on Mini Game Hub." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Extra page-specific styles -->
+  <style>
+    /* Purple ambient glow for this page */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 40% at 50% 0%, rgba(168, 85, 247, 0.05) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Override neon blue → purple for this page */
+    .nav .nav-logo span { color: var(--neon-purple); text-shadow: 0 0 20px rgba(168, 85, 247, 0.5); }
+    .status-dot { background: var(--neon-green); }
+
+    /* Info chips row */
+    .game-info-row {
+      display: flex;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+    .info-chip {
+      font-size: 0.65rem;
+      font-family: var(--font-display);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border-dim);
+      border-radius: 4px;
+      padding: 0.25rem 0.65rem;
+    }
+    .info-chip.highlight-purple {
+      color: var(--neon-purple);
+      border-color: rgba(168, 85, 247, 0.25);
+      background: rgba(168, 85, 247, 0.07);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Page Loader ─────────────────────────── -->
+  <div id="page-loader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- ── Page Transition Overlay ────────────── -->
+  <div id="transition-overlay"></div>
+
+  <!-- ── Navigation Bar ─────────────────────── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo" data-navigate="index.html">MINI<span>GAME</span>HUB</a>
+    <div class="nav-status">
+      <div class="status-dot"></div>
+      Game Ready
+    </div>
+  </nav>
+
+  <!-- ── Game Page Layout ───────────────────── -->
+  <div class="game-page">
+
+    <!-- Header -->
+    <div class="game-header">
+      <div>
+        <button class="btn-back" data-back="index.html">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 8H3M7 4L3 8l4 4"/>
+          </svg>
+          Back to Hub
+        </button>
+      </div>
+      <div class="game-header-info">
+        <span class="game-page-tag" style="color: var(--neon-purple); border-color: rgba(168,85,247,0.25); background: rgba(168,85,247,0.07);">
+          Board · 2–4 Players
+        </span>
+        <h1 class="game-page-title purple">
+          Snake <span>&amp; Ladder</span>
+        </h1>
+        <div class="game-info-row">
+          <span class="info-chip highlight-purple">● Active</span>
+          <span class="info-chip">10×10 Board</span>
+          <span class="info-chip">Dice Roll</span>
+          <span class="info-chip">Up to 4 Players</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game Stage -->
+    <div class="game-stage">
+      <!-- === GAME CONTAINER === -->
+      <!-- Game logic will be implemented here -->
+      <div class="game-container purple-accent" id="snake-ladder-game">
+        <div class="scanlines"></div>
+
+        <!-- Placeholder content — replace with game logic -->
+        <div class="placeholder-icon">🎲</div>
+        <p class="placeholder-label" style="color: rgba(168,85,247,0.6);">Game will load here</p>
+        <p class="placeholder-sub">Snake &amp; Ladder engine coming soon</p>
+      </div>
+      <!-- === END GAME CONTAINER === -->
+    </div>
+
+  </div>
+
+  <!-- ── Footer ─────────────────────────────── -->
+  <footer class="footer">
+    &copy; 2025 Mini Game Hub &nbsp;·&nbsp; <a href="index.html" data-navigate="index.html" style="color: var(--neon-purple); text-decoration: none;">← Back to all games</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

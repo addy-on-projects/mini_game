@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Game Hub — Click & Play Classic Games</title>
+  <meta name="description" content="Mini Game Hub — Play classic mini games instantly in your browser." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ── Page Loader ─────────────────────────── -->
+  <div id="page-loader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- ── Page Transition Overlay ────────────── -->
+  <div id="transition-overlay"></div>
+
+  <!-- ── Navigation Bar ─────────────────────── -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">MINI<span>GAME</span>HUB</a>
+    <div class="nav-status">
+      <div class="status-dot"></div>
+      2 Games Online
+    </div>
+  </nav>
+
+  <!-- ── Hero Section ───────────────────────── -->
+  <main class="hero">
+
+    <div class="hero-badge">Free to play · No signup needed</div>
+
+    <h1 class="hero-title">
+      <span class="word-mini">MINI&nbsp;</span><span class="word-game">GAME&nbsp;</span><span class="word-hub">HUB</span>
+    </h1>
+
+    <p class="hero-subtitle">Click &amp; Play Classic Games</p>
+
+    <div class="divider"></div>
+
+    <!-- ── Game Cards ──────────────────────── -->
+    <div class="games-grid">
+
+      <!-- Card 1 — Tic Tac Toe -->
+      <article class="game-card" data-card-link="tic-tac-to.html">
+        <div class="card-number">01</div>
+        <div class="card-icon">⊠</div>
+        <span class="card-tag">2 Players · Classic</span>
+        <h2 class="card-title">Tic Tac Toe</h2>
+        <p class="card-desc">
+          The timeless X vs O battle. Outsmart your opponent and claim three in a row before they do.
+        </p>
+        <button class="btn-play" data-navigate="tic-tac-toe.html">
+          Play Now
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 8h10M9 4l4 4-4 4"/>
+          </svg>
+        </button>
+      </article>
+
+      <!-- Card 2 — Snake and Ladder -->
+      <article class="game-card card-purple" data-card-link="snakeandladder.html">
+        <div class="card-number">02</div>
+        <div class="card-icon">🎲</div>
+        <span class="card-tag">2–4 Players · Board</span>
+        <h2 class="card-title">Snake &amp; Ladder</h2>
+        <p class="card-desc">
+          Roll the dice and race to the top. Dodge the snakes and climb the ladders in this classic board game.
+        </p>
+        <button class="btn-play" data-navigate="snake-ladder.html">
+          Play Now
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 8h10M9 4l4 4-4 4"/>
+          </svg>
+        </button>
+      </article>
+
+    </div>
+
+    <!-- ── Stats Bar ───────────────────────── -->
+    <div class="stats-bar">
+      <div class="stat-item">
+        <span class="stat-value">2</span>
+        <span class="stat-label">Games</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">0ms</span>
+        <span class="stat-label">Load Time</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">100%</span>
+        <span class="stat-label">Free</span>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ── Footer ─────────────────────────────── -->
+  <footer class="footer">
+    &copy; 2025 Mini Game Hub &nbsp;·&nbsp; Built for fun with love by aditya ☻
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
